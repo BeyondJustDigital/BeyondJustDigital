@@ -1,16 +1,17 @@
-## Hi there 👋
+# Beyond Just Digital
 
+**Beyond Just Digital** is a digital creative studio focused on building impactful digital products and brand experiences.
 
-**BeyondJustDigital/BeyondJustDigital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What We Do
+- Web & mobile development  
+- UI/UX design  
+- Brand identity & visuals  
+- Social media growth  
+- Video marketing  
 
-Here are some ideas to get you started:
+We design, build, and grow digital solutions that deliver real results.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
+## Contact
+🌐 Website: https://www.beyondjust.digital  
+📧 Email: beyondjdsolutions@yahoo.com  
+💬 WhatsApp: +234 902 670 0313
